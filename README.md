@@ -1168,6 +1168,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 ## PaaS
 
+  * [Altare](https://altare.gg/) - Cloud platform for deploying web apps, APIs, bots and agents. The Always Free plan includes one app with 4 GiB RAM, 125% CPU and 15 GiB disk, plus 10 GB of object storage, one each of PostgreSQL, MySQL and Valkey, and 10 Edge Functions with 3 million requests per month.
   * [ampt.dev](https://getampt.com/) - Ampt lets teams build, deploy, and scale JavaScript apps on AWS without complicated configs or managing infrastructure. Free Preview plan includes 500 invocations hourly, 2,500 invocations daily and 50,000 invocations monthly. Custom domains are allowed only in the paid plans.
   * [anvil.works](https://anvil.works) - Web app development with nothing but Python. Free tier with unlimited apps and 30-second timeouts.
   * [appwrite](https://appwrite.io) - Unlimited projects with no project pausing (supports websockets) and authentication service. 1 Database, 3 Buckets, 5 Functions per project in free tier.
